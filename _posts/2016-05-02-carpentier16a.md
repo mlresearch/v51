@@ -24,6 +24,7 @@ lastpage: 18
 page: 10-18
 order: 10
 cycles: false
+bibtex_author: Carpentier, Alexandra and Valko, Michal
 author:
 - given: Alexandra
   family: Carpentier

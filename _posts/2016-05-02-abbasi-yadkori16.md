@@ -17,6 +17,7 @@ lastpage: 1346
 page: 1338-1346
 order: 1338
 cycles: false
+bibtex_author: Abbasi-Yadkori, Yasin and Bartlett, Peter L. and Wright, Stephen J.
 author:
 - given: Yasin
   family: Abbasi-Yadkori

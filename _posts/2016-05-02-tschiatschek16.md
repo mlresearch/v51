@@ -23,6 +23,7 @@ lastpage: 779
 page: 770-779
 order: 770
 cycles: false
+bibtex_author: Tschiatschek, Sebastian and Djolonga, Josip and Krause, Andreas
 author:
 - given: Sebastian
   family: Tschiatschek

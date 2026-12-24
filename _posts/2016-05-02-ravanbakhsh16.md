@@ -18,6 +18,7 @@ lastpage: 818
 page: 809-818
 order: 809
 cycles: false
+bibtex_author: Ravanbakhsh, Siamak and Poczos, Barnabas and Schneider, Jeff and Schuurmans, Dale and Greiner, Russell
 author:
 - given: Siamak
   family: Ravanbakhsh

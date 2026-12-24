@@ -20,6 +20,7 @@ lastpage: 1222
 page: 1214-1222
 order: 1214
 cycles: false
+bibtex_author: Zander, Benito and Li{\'{s}}kiewicz, Maciej
 author:
 - given: Benito
   family: Zander

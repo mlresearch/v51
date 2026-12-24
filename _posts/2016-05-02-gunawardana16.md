@@ -25,6 +25,7 @@ lastpage: 563
 page: 556-563
 order: 556
 cycles: false
+bibtex_author: Gunawardana, Asela and Meek, Chris
 author:
 - given: Asela
   family: Gunawardana

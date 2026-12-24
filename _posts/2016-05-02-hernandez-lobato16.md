@@ -22,6 +22,7 @@ lastpage: 176
 page: 168-176
 order: 168
 cycles: false
+bibtex_author: Hernandez-Lobato, Daniel and Hernandez-Lobato, Jose Miguel
 author:
 - given: Daniel
   family: Hernandez-Lobato
